@@ -3,7 +3,7 @@
 How Bemade runs Odoo tests as a **pre-merge gate on GitHub-hosted projects**,
 using self-hosted runners in the Bemade Kubernetes cluster.
 
-This is the GitHub counterpart to the GitLab pipeline in `odoo-ci-dind.yaml`.
+Le pipeline GitLab correspondant a été retiré le 30 novembre 2026 ; ce guide décrit la voie GitHub Actions qui le remplace.
 Same cluster, same image, same tests — different forge.
 
 ---
