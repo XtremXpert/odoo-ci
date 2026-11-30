@@ -77,7 +77,7 @@ own credential secret.
 | App credential secret | `<release>-github`, ns `arc-runners` |
 | Workflow | `.github/workflows/tests.yml` in each client repo |
 | Skip gate script | `.github/scripts/odoo_log_to_junit.py`, vendored from `scripts/` here |
-| Smoke target | `github.com/bemade/arc-gate-test` |
+| Smoke target | *(retiré — le dépôt n'existe plus)* |
 
 ---
 
@@ -198,15 +198,9 @@ reading `only meaningful in a browser` does not fail anything.
 
 ---
 
-## 7. The smoke target: `bemade/arc-gate-test`
+## 7. The smoke target (retired)
 
-One module, one tour, ~2 minutes. Client repos are an expensive place to debug
-a runner — their suites run for tens of minutes and a broken runner blocks real
-pull requests.
-
-**If a client gate misbehaves, run this repo first.** Green here means the
-runner, dind, registry auth, container job, Postgres service and browser are
-all fine, and the problem is in the client repo.
+The `bemade/arc-gate-test` repository this section described no longer exists. What follows stays as a record of how the gate was validated; if a cheap smoke target is wanted again, re-create it under our own organisation.
 
 ### Proving the gate itself still works
 
