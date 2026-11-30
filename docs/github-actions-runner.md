@@ -43,7 +43,7 @@ runner pod              (namespace arc-runners, one scale set per client)
   └── dind sidecar      pulls + runs the job container
         │
         ▼
-   job container        registry.bemade.org/…/odoo-enterprise-ci:19.0
+   job container        ghcr.io/xtremxpert/odoo-ci:20.0
    + postgres:16 service
 ```
 
